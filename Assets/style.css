@@ -1,0 +1,92 @@
+ body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+
+        form {
+            padding: 20px;
+            margin-left: 30%;
+            
+
+        }
+
+        input[type="text"] {
+            margin-bottom: 4px;
+            margin-left: 20px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 5px;
+            width: 300px;
+        }
+        
+        #namaPengirim{
+            margin-bottom: 4px;
+            margin-left: 33px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 5px;
+            width: 309px;
+        }
+        #alamatPengirim{
+            margin-bottom: 4px;
+            margin-left: 87px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 5px;
+            width: 309px;
+        }
+        #nomorResi{
+            margin-bottom: 4px;
+            margin-left: 53px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 5px;
+            width: 309px;
+        }
+        #berat{
+            margin-bottom: 4px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 5px;
+            width: 309px;
+        }
+        button {
+            margin-left: 180px;
+            padding: 10px 20px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 9px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2e87d4;
+        }
+        #riwayat {
+            margin-left: 40%;
+            margin-top: 70px;
+            font-size: 20px;
+            
+        }
+        #riwayatPengiriman {
+            margin-left: 20%;
+            padding: 15px;
+            border-radius: 10px;
+            width: 65%;
+        }
+        #statusPaket {
+            margin-left: 20%;
+            margin-top: 20px;
+            background-color: #2de3fb;
+            padding: 15px;
+            border-radius: 10px;
+            width: 55%;
+        }
